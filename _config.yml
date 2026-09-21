@@ -9,6 +9,13 @@ markdown: kramdown
 plugins:
   - jekyll-sitemap
 
+# Archived documents stay published but out of the sitemap
+defaults:
+  - scope:
+      path: "baduxgo/graphic-design/archive"
+    values:
+      sitemap: false
+
 # Exclude from processing
 exclude:
   - Gemfile

@@ -54,9 +54,10 @@ proceeded to make matching design documents for the top three names.
 <figure style="margin: 1.5rem 0;">
   <a href="/baduxgo/graphic-design/design-comparison.pdf">
     <img src="/img/graphic-design/splash-comparison.png"
-         alt="Four opening screens side by side: Badux Go on a sky-blue wooden board, Lotus Go in
-         water blues and lily-pad green, Nexus Go as a white interchange on navy, and Flower Go as
-         a gold coneflower on deep green."
+         alt="Four designs side by side, each with its name, tagline, logo and opening screen:
+         Badux Go with a wooden board on sky blue, Lotus Go with a white water lily on pale blue
+         water, Nexus Go as a white interchange on navy, and Flower Go as a gold coneflower on
+         deep green."
          style="width: 100%; height: auto; border-radius: 10px;
                 box-shadow: 0 4px 15px rgba(0,0,0,0.2);" />
   </a>
