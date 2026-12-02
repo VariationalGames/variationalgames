@@ -8,7 +8,7 @@ title: Rules of Badux
 ## Introduction
 
 Badux follows the exact same rules as the traditional game of Go (also known as Baduk or Weiqi),
-just played on a hexagonal board instead of a square one. If you already know how to play Go, you
+but played on a hexagonal board instead of a square one. If you already know how to play Go, you
 already know how to play Badux.
 
 Interestingly, the hexagonal topology actually makes Badux a *simpler* game than regular Go. There
@@ -18,7 +18,7 @@ mechanics on a hex board, transitioning to the square board is straightforward.
 
 This document provides a complete explanation of the rules, assuming no prior knowledge of Go. If
 you're already familiar with Go and just want to understand what's different about Badux, skip
-ahead to [Differences from Regular Go](#differences-from-regular-go) at the end.
+ahead to [Differences from Traditional Go](#differences-from-traditional-go) at the end.
 
 **Note:** Badux is the name of the game. [BaduxGo.com](https://baduxgo.com) is the online server
 where you can play.
@@ -78,7 +78,8 @@ traditional Go board sizes:
 ## Objective
 
 The goal of Badux is to control more *area* than your opponent. Area consists of empty cells that
-your stones surround, plus your living stones on the board.
+your stones surround, plus your living stones on the board, plus any dead opponent stones still on
+the board.
 
 ## Basic Play
 
@@ -285,12 +286,12 @@ score for neither player and are typically filled in at the end of the game befo
 4. A stone or group with no liberties is captured and removed
 5. You may not play a stone that would have no liberties (unless it captures)
 6. The game ends when both players pass
-7. Score = your area (stones on board + empty cells you surround)
+7. Score = your area (your living stones + empty cells you surround + dead opponent stones)
 8. Highest score wins (White adds komi)
 
 ---
 
-## Differences from Regular Go
+## Differences from Traditional Go
 
 If you're already familiar with Go, here's what's different about Badux:
 
@@ -331,7 +332,7 @@ board, but is probably ill advised, because it gives away too much influence:
 </div>
 
 This suggests that a 4-4 opening on a hex board is sub-optimal, and a 3-3 opening is probably
-stronger on a hex board than on a square one.
+stronger on a hex board than on a square one. But we really don't know yet.
 
 ### No Cuts
 
@@ -352,12 +353,24 @@ that was just captured. In Badux, the geometry of the hex board means that simpl
 board position) still applies for theoretical edge cases, but in practice, you won't encounter ko
 fights in Badux.
 
+### No Ladders
+
+A ladder in Go is a chase. A stone in atari runs, the chaser puts it in atari again, and the chase
+zigzags across the board until the running stones reach the edge or a friendly stone. It works
+because, on a square board, a stone that runs out of atari gains only two liberties, so one more
+move puts it in atari again.
+
+On a hex board, any two neighboring points share two neighbors in common. When a stone in atari
+extends, those two are already taken by the chaser, so the new stone brings three fresh liberties,
+and no single move can put the group back in atari. The chase ends after one step. There are no
+ladders to read out, and no ladder breakers to look for.
+
 ### A Learning Tool
 
-Because Badux eliminates hanes, cuts, and kos, it presents the core mechanics of Go in a simplified
-form. This makes Badux an excellent way to learn the fundamentals—capturing, life and death, and
-territory—without getting bogged down in some of Go's more complex tactical patterns. Once you're
-comfortable with Badux, transitioning to traditional Go becomes much easier.
+Because Badux eliminates hanes, cuts, kos, and ladders, it presents the core mechanics of Go in a
+simplified form. This makes Badux an excellent way to learn the fundamentals—capturing, life and
+death, and territory—without getting bogged down in some of Go's more complex tactical patterns.
+Once you're comfortable with Badux, transitioning to traditional Go becomes much easier.
 
 ---
 
