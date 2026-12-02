@@ -88,11 +88,33 @@ like the best.
   </figcaption>
 </figure>
 
+One more survey narrowed the three down to Lotus Go. Along the way, the people who took it gave me
+some useful UX insights, and those brought some improvements to the Lotus Go design. You can read
+the [full survey results](https://badux.substack.com/p/new-name-and-design-for-badux-are) on
+Substack. Here is the latest version of the design:
+
+<figure style="margin: 1.5rem 0;">
+  <a href="/baduxgo/graphic-design/lotus-go-design-sheet.pdf">
+    <img src="/img/graphic-design/lotus-go-screens.png"
+         alt="The revised Lotus Go design in light mode: the game lobby beside the game page, both
+         on pale blue, with green panels, the six-petal lotus logo and a round green hex board."
+         style="width: 100%; height: auto; border-radius: 10px;
+                box-shadow: 0 4px 15px rgba(0,0,0,0.2);" />
+  </a>
+  <figcaption style="font-size: 0.85rem; color: #7f8c8d; text-align: center;
+                     margin-top: 0.5rem;">
+    The revised Lotus Go design, light mode: the game lobby and the game page.
+  </figcaption>
+</figure>
+
 I've drawn a lot in the past, and painted, and paid attention to UX concerns, but this is my first
 foray into graphic design itself. It was pretty fun, and I'm really proud of my results. Here they
 are:
 
 - [Design reference documents (All 4)](/baduxgo/graphic-design/design-sheets-all-4.pdf)
 - [Design comparison document](/baduxgo/graphic-design/design-comparison.pdf)
+- [Lotus Go design reference document (revised November 2026)][lotus-sheet]
 
 What adjustments would you make? Which one is your favorite? Let me know what you think!
+
+[lotus-sheet]: /baduxgo/graphic-design/lotus-go-design-sheet.pdf
